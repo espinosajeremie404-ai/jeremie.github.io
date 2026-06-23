@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+header{
+    background:#1e3a5f;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    background:#243b55;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    margin-top:15px;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    background:#2c4a68;
+    color:white;
+    padding:30px;
+}
+
+.about{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    margin-top:30px;
+}
+
+.feature{
+    padding:80px 10%;
+    background:white;
+}
+
+.feature-box{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.feature img{
+    width:100%;
+    border-radius:10px;
+}
+
+.story{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.story img{
+    width:300px;
+    border-radius:10px;
+}
+
+.story video{
+    width:300px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+footer{
+    background:#1e3a5f;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>JEREMIE</h2>
+
+    <nav>
+        <a href="#">About</a>
+        <a href="#">Skills</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Hello, I'm Jeremie Espinosa</h1>
+    <p>Student • Designer • Technology Enthusiast</p>
+</section>
+
+<section class="stats">
+    <div>
+        <h2>6+</h2>
+        <p>Projects</p>
+    </div>
+
+    <div>
+        <h2>100%</h2>
+        <p>Passion</p>
+    </div>
+
+    <div>
+        <h2>∞</h2>
+        <p>Creativity</p>
+    </div>
+</section>
+
+<section class="about">
+    <h2>About Me</h2>
+
+    <p>
+        I enjoy coding, graphic design, and learning
+        new technologies.
+    </p>
+
+    <div class="about-grid">
+        <div>
+            <h3>My Skills</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Canva</li>
+                <li>Graphic Design</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Fun Facts</h3>
+            <ul>
+                <li>Love Technology</li>
+                <li>Creative Thinker</li>
+                <li>Fast Learner</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="feature">
+    <div class="feature-box">
+
+        <img src="featured.jpg" alt="Featured Photo">
+
+        <div>
+            <h2>Featured Place</h2>
+
+            <p>
+                 Lanca offers a raw, scenic environment where you can unwind, swim, and enjoy the calming sound of the waves.
+            </p>
+
+            <h3>Highlights</h3>
+            <ul>
+                <li>Beautiful View</li>
+                <li>Memorable Experience</li>
+                <li>Great Learning Opportunity</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section class="story">
+    <h2>My Story Through Pictures & Video</h2>
+
+    <br>
+
+    <img src="myphoto.jpg" alt="My Photo">
+
+    <br><br>
+
+    <video controls>
+        <source src="myvideo.mp4" type="video/mp4">
+    </video>
+</section>
+
+<footer>
+    <p>© 2026 JEREMIE ESPINOSA</p>
+</footer>
+
+</body>
+</html>
